@@ -10,7 +10,7 @@
 // Twisted Nether, nothing to set.
 (function () {
   try {
-    if (localStorage.getItem("eminence-report-theme") === "plain") {
+    if (localStorage.getItem("report-theme") === "plain") {
       document.documentElement.setAttribute("data-theme", "plain");
     }
   } catch (e) {}
@@ -149,7 +149,7 @@
     border-bottom: 1px solid var(--border);
   }
   .topbar-left { display: flex; align-items: center; gap: 1rem; }
-  /* Guild wordmark, replacing the plain "Eminence" text -- user request,
+  /* Guild wordmark, replacing the plain guild text -- user request,
      2026-08-30 (the logo already says it, kept only "Raid Analyzer" as a
      separate label since the image doesn't). Sized a bit taller than the
      old 1.15rem text line it replaces -- a detailed graphic mark needs
@@ -159,7 +159,7 @@
   .brand-logo { display: block; height: 2.1rem; width: auto; }
   .topbar .brand { display: flex; align-items: baseline; gap: .65rem; }
   /* Generic (no-guild-affiliation) report's own text brand mark -- no
-     uppercase/letter-spacing like the old "Eminence" wordmark had, since
+     uppercase/letter-spacing like the old guild wordmark had, since
      "JabuJabu's TBC Raid Analyzer" is a full phrase, not a short logotype;
      stretched that way it would just look oversized. */
   .topbar .mark { font-family: "Cinzel", Georgia, serif; font-weight: 700; font-size: 1.05rem; color: var(--gold); }
@@ -7917,7 +7917,7 @@ Strength">&#10003;</span></td>
   // owns the click + button visuals from here on.
   (function () {
     var root = document.documentElement;
-    var STORAGE_KEY = "eminence-report-theme";
+    var STORAGE_KEY = "report-theme";
     var toggle = document.getElementById("themeToggle");
     var thumb = document.getElementById("themeToggleThumb");
     if (!toggle || !thumb) return;
